@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    background-image: url("assets/90sbackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    opacity: 0.95;
+
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #cecece;
+    padding: 15px;
+    display: flex;
+    border: 5px ridge rgb(107, 107, 107);
+    justify-content: center;
+    gap: 20px;
+    z-index: 999;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    display: block;
+}
+
+nav a:hover{
+    text-decoration: underline;
+    color:rgb(18, 95, 35);
+}
+
+nav a:visited{
+    font-weight: bold;
+    color:rgb(188, 75, 75);
+}
+
+#wrapper {
+    width: 1400px;
+    margin: 80px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 5px ridge rgb(255, 255, 255);
+}
+
+header {
+    padding: 20px;
+    background-color: #ffd0d0;
+    border-bottom: 10px solid #502f2f;
+}
+
+/* Header IMG */
+header img {
+    width: 100%;
+    height: 450px;
+    display: block;
+}
+
+.nineties {
+    padding: 20px;
+}
+
+.nineties-section{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    margin: 30px 0;
+    padding: 15px;
+
+}
+
+.nineties-section img {
+    width: 220px;
+    height: auto;
+    border: 3px solid black;
+}
+
+.nineties-text {
+    flex: 1;
+}
+
+.nineties-text h1 {
+    margin-top: 0;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+    font-style: italic;
+}
+
+.nineties-text p {
+    font-size: 25px;
+    line-height: 1;
+}
+
+.nineties-section:nth-of-type(even){
+    flex-direction: row-reverse;
+}
+
+hr.solid {
+  border-top: 3px solid #bbb;
+}

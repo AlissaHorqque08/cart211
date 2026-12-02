@@ -1,0 +1,96 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: white;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #cecece;
+    padding: 15px;
+    display: flex;
+    border: 5px ridge rgb(107, 107, 107);
+    justify-content: center;
+    gap: 20px;
+    z-index: 999;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    display: block;
+}
+
+nav a:hover{
+    text-decoration: underline;
+    color:rgb(64, 179, 255);
+}
+
+nav a:visited{
+    font-weight: bold;
+    color:rgb(80, 111, 141);
+}
+
+#wrapper{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px 80px 20px;
+}
+
+header{
+    background-color: #184160;
+    color:white;
+    padding: 50px 40px;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+}
+
+header h1{
+    color:white;
+}
+
+h1{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.twentytwenty-information{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 30px;
+}
+
+.card{
+    background-color: #f8f8f8;
+    padding: 30px;
+    border: 1px solid black
+}
+
+.card:hover{
+    transform: translateY(-4px);
+    background-color: white;
+}
+
+.card h2{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+}
+
+.card p{
+    font-size: 15.2px;
+    color: #616161;
+    margin-bottom: 15px;
+}
+
+.card p:last-child{
+    margin-bottom: 0;
+}
+
