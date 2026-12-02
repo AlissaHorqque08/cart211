@@ -52,17 +52,18 @@ nav a:visited{
 }
 
 .header-section{
+    padding: 70px;
     background: #3c923c;
-    height: 60px;
+    height: 0px;
     border-bottom: 3px solid #47eaff;
     width: 100%;
-    text-align: center;
     font-size: xx-large;
     color: white;
     text-transform: uppercase;
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.57);
     text-decoration:underline;
-    text-indent: 20px;
+    text-indent: 330px;
+
 
 }
 
@@ -71,7 +72,7 @@ nav a:visited{
     flex-wrap: wrap;
     gap: 28px;
     justify-content: center;
-    padding: 30px 15px 15px;
+    padding: 10px 15px 15px;
     background: #eef4fc;
 }
 
