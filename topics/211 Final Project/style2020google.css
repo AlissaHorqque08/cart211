@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #cecece;
+    padding: 15px;
+    display: flex;
+    border: 5px ridge rgb(107, 107, 107);
+    justify-content: center;
+    gap: 20px;
+    z-index: 999;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    display: block;
+}
+
+nav a:hover{
+    text-decoration: underline;
+    color:rgb(64, 179, 255);
+}
+
+nav a:visited{
+    font-weight: bold;
+    color:rgb(80, 111, 141);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper{
+    width: 600px;
+    margin-top: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.google-logo img{
+    width:272px;
+    margin-bottom: 30px;
+}
+
+.search-area{
+    width: 100%;
+    position: relative;
+}
+
+.search-bar {
+    width: 100%;
+    height: 44px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    
+    padding-left: 20px;
+    font-size:16px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+}
+
+.popup {
+    display: none;
+    position: absolute;
+
+    top:44px;
+    left: 0;
+    width: 100%;
+    background: white;
+    border: 1px solid #dfe1e5;
+    z-index: 10;
+
+}
+.search-history {
+    display: flex;
+    flex-direction: column;
+
+    position: static;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: white;
+    gap: 0;
+}
+
+.search-history a {
+    padding: 14px 20px;
+    color: #202124;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.search-history a:hover {
+    background: #f1f3f4;
+    color: #202124;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.action-buttons button {
+    background: #e2e4e5;
+    border-radius: 8px;
+    color: #3c4043;
+    padding: 10px 18px;
+    font-size: 14px;
+    
+}

@@ -253,3 +253,145 @@ figcaption {
     margin-bottom: 16px;
     display: block;
 }
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 75px 10px 20px;
+        min-height: 100vh;
+        align-items: flex-start;
+        box-sizing: border-box;
+    }
+
+    nav {
+        position: fixed;
+        width: auto;
+        right: 0;
+        padding: 12px 8px;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+        border-width: 3px;
+    }
+
+    nav a {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    #wrapper {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        border-width: 3px;
+        border-radius: 12px;
+    }
+
+    .header-section {
+        width: 100%;
+        height: auto;
+        min-height: 90px;
+        padding: 25px 10px;
+
+        box-sizing: border-box;
+
+        font-size: 25px;
+        text-align: center;
+        text-indent: 0;
+    }
+
+    .twothousandandten-ads {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 15px 10px;
+    }
+
+    .cards {
+        width: 100%;
+        max-width: 400px;
+        flex: none;
+        box-sizing: border-box;
+        padding: 15px 12px;
+    }
+
+    .cards a:first-of-type {
+        width: 100%;
+        height: 180px;
+        box-sizing: border-box;
+    }
+
+    .cards a:first-of-type img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .cards h3 {
+        font-size: 23px;
+    }
+
+    .cards p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .cards a:last-of-type {
+        font-size: 22px;
+        padding: 8px 12px;
+    }
+
+    .popup {
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .popup-content {
+        width: 100%;
+        max-width: 500px;
+        max-height: 85vh;
+        overflow: hidden;
+        box-sizing: border-box;
+        border-width: 3px;
+        border-radius: 12px;
+    }
+
+    .popup-titlebar {
+        padding: 10px 12px;
+        gap: 10px;
+    }
+
+    .popup-titlebar h2 {
+        font-size: 17px;
+        margin: 0;
+    }
+
+    .popup-titlebar a {
+        font-size: 11px;
+        padding: 5px 9px;
+        flex-shrink: 0;
+    }
+
+    .popup-body {
+        padding: 15px;
+        font-size: 14px;
+        line-height: 1.5;
+        max-height: calc(85vh - 65px);
+        overflow-y: auto;
+        box-sizing: border-box;
+    }
+
+    .popup-body p {
+        padding: 8px 10px;
+        margin-bottom: 12px;
+    }
+
+    .popup-body img {
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+}
